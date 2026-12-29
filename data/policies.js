@@ -1,6 +1,6 @@
 window.POLICY_DB_META = {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T22:50:17.039Z",
+  "generatedAt": "2026-12-29T02:19:44.680Z",
   "sources": [
     "manual"
   ]
